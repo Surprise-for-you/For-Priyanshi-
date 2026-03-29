@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Priyanshi ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #fff;
+      text-align: center;
+    }.container {
+  padding: 50px 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+.message {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 20px auto;
+  line-height: 1.6;
+}
+
+.btn {
+  margin-top: 30px;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 25px;
+  background: #fff;
+  color: #ff6f91;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ffe0e6;
+}
+
+.surprise {
+  display: none;
+  margin-top: 30px;
+  font-size: 1.3rem;
+}
+
+.qr {
+  margin-top: 40px;
+}
+
+canvas {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Hey Priyanshi ❤️</h1><div class="message">
+  I am Vishal, and I just want to tell you something from my heart...
+  I truly love you. You are the most beautiful and special part of my life.
+  I promise to always care for you, respect you, and stand by your side no matter what.
+  Your smile means everything to me, and I will always try to keep you happy.
+</div>
+
+<button class="btn" onclick="showSurprise()">Click for Surprise 🎁</button>
+
+<div class="surprise" id="surprise">
+  💖 Surprise! 💖<br><br>
+  Priyanshi, I promise to take care of you forever.
+  I will support you in every situation,
+  and I will never leave your side.
+  You are my everything ❤️
+</div>
+
+<div class="qr">
+  <p>Scan this ❤️</p>
+  <canvas id="qrcode"></canvas>
+</div>
+
+  </div>  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>  <script>
+    function showSurprise() {
+      document.getElementById('surprise').style.display = 'block';
+    }
+
+    new QRCode(document.getElementById("qrcode"), {
+      text: "Vishal ❤️ Priyanshi - I will always love you and take care of you forever",
+      width: 150,
+      height: 150
+    });
+  </script></body>
+</html>
